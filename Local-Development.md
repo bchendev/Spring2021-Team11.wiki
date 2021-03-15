@@ -5,7 +5,7 @@ This is probably not what you want if you're testing your code locally. Instead,
 you should run a local version of Datastore and tell your local code to connect
 to that instead.
 
-First, `cd` into the `todo-list` directory, and then start by running this
+First, `cd` into the `web` directory, and then start by running this
 command:
 
 ```bash
