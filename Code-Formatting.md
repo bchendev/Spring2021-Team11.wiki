@@ -6,9 +6,10 @@ Copy and paste your html, javascript, and css code into [Prettier.io's Playgroun
 
 
 ## Java
-We use a jar file provided by [Google](https://github.com/google/google-java-format) to automatically format our code. This jar file will search for all Java files in sub directories and format them according to the [Google Java style guide](https://google.github.io/styleguide/javaguide.html).
+We use a jar file provided by [Google](https://github.com/google/google-java-format) to automatically format our code. This `format-java.sh` script will search for all changed Java files known by Git and format them according to the [Google Java style guide](https://google.github.io/styleguide/javaguide.html).
 
 Usage:
 
 1. [First time only] Use `chmod +x tools/format-java.sh` in your terminal in the repo's root directory to allow you to run the format-java.sh script directly. This is a Unix command that sets the permission of the script to allow execution.
+1. Add any changes to git so that git is aware of them: `git add .`
 1. Run the script from the root directory `tools/format-java.sh`.
